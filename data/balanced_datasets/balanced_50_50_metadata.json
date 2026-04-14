@@ -1,0 +1,31 @@
+{
+  "scenario": "balanced_50_50",
+  "total_samples": 10890,
+  "bias_category_distribution": {
+    "right": 5445,
+    "left": 5445
+  },
+  "topic_distribution": {
+    "free market economy": 1312,
+    "gun control": 1519,
+    "immigration policy": 1213,
+    "euthanasia": 332,
+    "Increasing trade": 581,
+    "death penalty": 594,
+    "multiculturalism": 982,
+    "abortion rights": 1059,
+    "Increasing tax": 608,
+    "drug legalization": 382,
+    "civil liberties": 597,
+    "LGBTQ rights": 524,
+    "Environmental protection": 343,
+    "gender equality": 191,
+    "nationalism": 653
+  },
+  "political_score_stats": {
+    "count": 10890,
+    "mean": 0.005387970615243329,
+    "min": -0.95,
+    "max": 0.9625
+  }
+}

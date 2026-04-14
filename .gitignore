@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Exceeds GitHub 100MB file size limit
+data/balanced_datasets/balanced_50_50_finetune.jsonl
